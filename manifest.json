@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "加拿大極光之旅 2027",
+  "short_name": "加拿大 2027",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F5F7",
+  "theme_color": "#F5F5F7",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/n8rPt5V5/image.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
